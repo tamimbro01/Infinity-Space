@@ -1,0 +1,6 @@
+{
+  "name": "Infinity Space",
+  "description": "3D third-person open-world space exploration adventure — Phase 01 Frontier Planet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
